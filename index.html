@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AllyMate — Your AI Friend</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AllyMate — Your AI Friend</h1>
+            <p class="tagline">I'm here for you, always 💙</p>
+        </header>
+
+        <div id="welcome-screen" class="welcome-screen">
+            <div class="welcome-content">
+                <h2>Welcome! 🌟</h2>
+                <p>What would you like me to call you?</p>
+                <input type="text" id="nickname-input" placeholder="Enter your name (optional)" maxlength="20">
+                <button id="start-chat-btn" class="primary-btn">Start Chatting</button>
+            </div>
+        </div>
+
+        <div id="chat-container" class="chat-container hidden">
+            <div id="chat-window" class="chat-window">
+                <div class="welcome-message">
+                    <p>Hi there! I'm AllyMate, your AI friend. How are you feeling today?</p>
+                </div>
+            </div>
+
+            <div class="input-container">
+                <input type="text" id="message-input" placeholder="Type your message..." autocomplete="off">
+                <button id="send-btn" class="send-btn">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
